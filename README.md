@@ -1,4 +1,4 @@
-# MR-SOC | DualShield Enterprise
+# MR-SOC & NOC Dept. | King Khalid University Development Strategy
 
 **v2.0.0-preview — Institutional Integration Edition**
 
